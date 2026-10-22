@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Remove Youtube GIFs</title>
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <h1>Remove Youtube GIFs</h1>
+    <p class="lead">What should happen to the animated GIFs in YouTube comments?</p>
+
+    <div class="options">
+      <label>
+        <input type="radio" name="mode" value="block" />
+        <span>
+          <strong>Block</strong>
+          <small>The GIF is never downloaded.</small>
+        </span>
+      </label>
+
+      <label>
+        <input type="radio" name="mode" value="allow" />
+        <span>
+          <strong>Allow</strong>
+          <small>Nothing is changed.</small>
+        </span>
+      </label>
+    </div>
+
+    <p class="status" id="status"></p>
+
+    <script type="module" src="panel.js"></script>
+  </body>
+</html>

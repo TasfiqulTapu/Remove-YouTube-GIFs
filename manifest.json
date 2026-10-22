@@ -28,8 +28,8 @@
   "declarative_net_request": {
     "rule_resources": [
       {
-        "id": "block-animated",
-        "enabled": true,
+        "id": "blocks",
+        "enabled": false,
         "path": "rules/blocks.json"
       }
     ]
