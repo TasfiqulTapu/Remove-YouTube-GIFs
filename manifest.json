@@ -17,6 +17,13 @@
   "background": {
     "scripts": ["src/background.js"]
   },
+  "action": {
+    "default_title": "Remove YouTube GIFs",
+    "default_popup": "src/panel/panel.html",
+    "default_icon": {
+      "48": "icons/icon.svg"
+    }
+  },
   "content_scripts": [
     {
       "matches": ["*://*.youtube.com/*"],
