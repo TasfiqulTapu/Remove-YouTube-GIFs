@@ -1,5 +1,6 @@
 const inputs = Array.from(document.querySelectorAll('input[name="mode"]'));
 const status = document.getElementById("status");
+const DEFAULT_MODE = "block";
 
 
 async function send(type, payload) {
@@ -32,5 +33,5 @@ const current = await send("rmytgif:mode:get");
 if (current && current.mode) {
   render(current.mode);
 } else {
-  render("pause");
+  render(DEFAULT_MODE);
 }

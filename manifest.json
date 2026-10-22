@@ -5,11 +5,14 @@
   "description": "Removes GIFs from YouTube.",
   "browser_specific_settings": {
     "gecko": {
-      "id": "rmytgifs@extensions.local",
-      "strict_min_version": "115.0",
+      "id": "rmytgif@extensions.local",
+      "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": ["none"]
       }
+    },
+    "gecko_android": {
+      "strict_min_version": "140.0"
     }
   },
   "permissions": ["storage", "scripting", "declarativeNetRequest"],
