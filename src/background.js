@@ -50,6 +50,21 @@ browser.runtime.onMessage.addListener((message, sender) => {
     case "rmytgif:mode:set":
       return setMode(message.mode).then((mode) => ({ mode }));
 
+
+    case "rmytgif:stats":
+      return (async () => {
+        if (typeof tabId === "number") {
+          const count = Number(message.count) || 0;
+          try {
+            await browser.action.setBadgeText({ tabId, text: count > 0 ? String(count) : "" });
+            await browser.action.setBadgeBackgroundColor({ tabId, color: "#ff4d4f" });
+          } catch (error) {
+          }
+        }
+        return { ok: true };
+      })();
+
+
     default:
       return undefined;
   }
