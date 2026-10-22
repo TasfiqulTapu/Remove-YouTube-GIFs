@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Remove YouTube GIFs",
+  "version": "0.0.1",
+  "description": "Removes GIFs from YouTube.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "rmytgifs@extensions.local",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["storage", "scripting", "declarativeNetRequest"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "background": {
+    "scripts": ["src/background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "block-animated",
+        "enabled": true,
+        "path": "rules/blocks.json"
+      }
+    ]
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  }
+}
