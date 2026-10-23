@@ -1,6 +1,4 @@
-# Remove YouTube GIFs
-
-![Remove YouTube GIFs icon](icons/icon.svg)
+<h1><img src="icons/icon.svg" alt="icon" width="32" height="32" /> Remove YouTube GIFs</h1>
 
 A Firefox extension that removes GIFs from YouTube.
 
