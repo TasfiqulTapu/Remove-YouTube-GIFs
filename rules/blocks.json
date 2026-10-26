@@ -14,13 +14,23 @@
         "priority": 1,
         "action": { "type": "block" },
         "condition": {
-        "urlFilter": "_webp_animated",
+        "urlFilter": "||i.ytimg.com/an_webp/",
         "resourceTypes": ["image", "media"],
         "initiatorDomains": ["youtube.com"]
         }
     },
     {
         "id": 3,
+        "priority": 1,
+        "action": { "type": "block" },
+        "condition": {
+        "urlFilter": "_webp_animated",
+        "resourceTypes": ["image", "media"],
+        "initiatorDomains": ["youtube.com"]
+        }
+    },
+    {
+        "id": 4,
         "priority": 1,
         "action": { "type": "block" },
         "condition": {
