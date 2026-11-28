@@ -1,9 +1,9 @@
-// AI Generated
+//TOFO:  Recheck MUtationObserver 
 (function () {
   "use strict";
 
   const DB_KEY = "rmytgif:mode";
-  const MODES = ["block", "hide", "allow"];
+  const MODES = ["ultrablock", "block", "hide", "allow"];
   const DEFAULT_MODE = "block";
 
   const IMAGES = "ytw-comment-image-attachment-view-model img";
@@ -67,7 +67,10 @@
         button.remove();
       });
     }
-
+    if (currentMode === "ultrablock") {
+      const container = img.closest("ytw-comment-image-attachment-view-model");
+      container.style.display = "none";
+    }
 
     if (!statsTimer) {
       statsTimer = setTimeout(() => {

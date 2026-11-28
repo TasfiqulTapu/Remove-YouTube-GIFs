@@ -1,6 +1,6 @@
 const DB_KEY = "rmytgif:mode";
 const RULES = "blocks";
-const MODES = ["block","hide","allow"];
+const MODES = ["ultrablock", "block", "hide", "allow"];
 const DEFAULT_MODE = "block";
 
 
@@ -24,7 +24,7 @@ async function setMode(mode) {
 
 
 async function syncRules(mode) {
-  const shouldBlock = mode === "block";
+  const shouldBlock = mode === "block" || mode === "ultrablock";
   if (rulesEnabled === shouldBlock) return;
 
   try {
