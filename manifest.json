@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Remove YouTube GIFs",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "description": "Removes GIFs from YouTube.",
   "browser_specific_settings": {
     "gecko": {

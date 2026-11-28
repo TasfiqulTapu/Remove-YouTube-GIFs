@@ -1,6 +1,6 @@
 const DB_KEY = "rmytgif:mode";
 const RULES = "blocks";
-const MODES = ["block", "allow"];
+const MODES = ["block","hide","allow"];
 const DEFAULT_MODE = "block";
 
 
