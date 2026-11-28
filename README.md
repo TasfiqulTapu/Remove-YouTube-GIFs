@@ -8,4 +8,6 @@ Available on the [Firefox Add-ons site](https://addons.mozilla.org/en-US/firefox
 
 ### Source
 
-See [`manifest.json`](manifest.json) for extension metadata and [`src/`](src/) for the extension code. The blocking rules live in [`rules/`](rules/).
+- extension metadata [`manifest.json`](manifest.json)
+- extension code [`src/`](src/)
+- blocking rules [`rules/`](rules/).
